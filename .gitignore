@@ -1,0 +1,13 @@
+# Local decisions and learning records
+/.scratch/
+/knowledge/inbox.md
+/knowledge/rules.md
+
+# Local environment and generated files
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store

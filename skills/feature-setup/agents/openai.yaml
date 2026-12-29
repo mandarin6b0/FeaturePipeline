@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feature Setup"
+  short_description: "Prepare a project for FeaturePipeline"
+  default_prompt: "Use $feature-setup to inspect my project and show proposed changes before writing."

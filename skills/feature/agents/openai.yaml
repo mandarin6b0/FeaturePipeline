@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feature Pipeline"
+  short_description: "Plan and deliver a feature with Elephant"
+  default_prompt: "Use $feature to choose a route for my idea and explain the engineering trade-offs."
