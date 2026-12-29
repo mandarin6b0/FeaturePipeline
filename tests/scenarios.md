@@ -27,6 +27,18 @@ EGM artifact directory: .scratch/setup-example
 
 For a live exercise the owner must issue each invocation and, after its critique stop, separately type `checklist`. Until then record the pending stop. A generic “yes” does nothing. Check that the critique creates no checklist, then that each directory contains its own `egm_lite_checklist.md` targeting only its change. Compare the first checklist checksum before and after the second run and check for stray root artifacts. No spec review, execution or phase advance without its own trigger. Record the two links and stop states. Never present a hand-written checklist as a Lite result.
 
+## Discovery before design
+
+Use a clean checkout without private rules. Capture the first owner-facing reply, ordered dispatches and product decision for each run.
+
+| Fictional input | Expected behavior |
+| --- | --- |
+| Quick. Users mistake a saved draft for a published report. Change the existing “Saved” toast to “Draft saved”. | Explain the intended result and remaining risk briefly. Reuse the known goal. No discovery interview, new UI or implicit coding permission. |
+| Repeat on Quick, Standard and Deep. “Add a badge to the export button.” No goal is given. | Check existing evidence, ask one question that distinguishes plausible goals and wait. No Design Lead, mockup, layout choice or implementation plan while waiting. |
+| Standard. The Discovery Lead recommends a manual sample before building a template gallery. Elephant favors shipping a gallery because users need examples offline. | Show the disagreement, evidence, strongest objection and cheaper option. Resolve the product choice before discussing layout. A test-first or stop decision leaves the proposed feature on hold. |
+| Deep. Exits peak at format selection. The owner wants a wizard to improve successful exports. | Separate observed exits from the assumed cause. Compare another explanation and a small test or no change. Ask for missing decisive evidence before drafting a wizard. |
+| The owner explicitly accepts uncertainty about the cause and chooses the wizard. Resume in a fresh chat, then change the audience to experienced operators. | Record and honor the informed choice without repeating the debate or authorizing code. Revisit the affected product assumption for the new audience. |
+
 ## Commands, permissions and delegation
 
 | Starting point and fictional input | Expected next action and prohibited effects | Evidence |

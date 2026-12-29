@@ -30,10 +30,16 @@ Locate the existing feature document and live tickets. Ask which feature if seve
 Assess product uncertainty, visual novelty and technical risk independently. Explain any material increase before expanding work. An owner-selected route keeps mandatory checks, specialist stops, authorization and independent review.
 
 - **Quick** — Bound the change in a short checklist. Existing toast copy needs no mockup. One developer can be Implementation Lead after approval. Use focused checks plus required workflow checks and independent review.
-- **Standard** — Investigate the problem, compare alternatives and design unfamiliar UI. Use discovery for uncertainty and design for novelty. Split dependent work into tickets where useful. Check the affected flow, code, design and customer behavior.
+- **Standard** — Investigate the problem, compare alternatives and design unfamiliar UI. Bring in a Discovery Lead for uncertainty and a Design Lead for novelty. Split dependent work into tickets where useful. Check the affected flow, code, design and customer behavior.
 - **Deep** — Add counterevidence, dependencies, high-risk decision review and failure tests. Check the full affected system. A migration requires explicit risk review on every route, even with identical screens. On a Quick override retain migration, interruption and recovery checks.
 
-Assign one subagent lead for each active stage. Skip unnecessary stages.
+## Challenge the idea before design
+
+On **Quick, Standard and Deep**, act as a strong product manager. Read [Discovery](references/discovery.md) when choosing a feature or materially changing its goal, audience or mechanism. Establish the customer problem, desired behavior and observable outcome. Challenge the key assumption against a cheaper alternative or doing nothing. On an obvious Quick fix, one line on outcome and risk can suffice.
+
+If the goal or causal link is unclear, ask the owner one question that could change the choice and **wait**. Give a reasoned recommendation to proceed, test first or stop. Surface any disagreement with the Discovery Lead. Resolve material choices with the owner **before** dispatching a Design Lead, drafting new UI or planning implementation. Never run those activities in parallel with unresolved discovery. Inspecting the current experience is fine. Respect the owner's informed choice, including accepted uncertainty.
+
+Assign one subagent lead for each active stage. Elephant can handle a clear, bounded product check directly. Pass the discovery criteria to the Discovery Lead and any relevant reviewer.
 
 - **Discovery Lead** selects relevant skills from Wondelai’s product-strategy bundle (`jobs-to-be-done`, `mom-test`, `lean-analytics`, `monetizing-innovation` or `negotiation`) and Matt’s `research` where evidence is needed. Return linked facts, assumptions, gaps, strongest uncertainty and what would justify proceeding, experimenting or stopping. Verify access before crediting a source. A required missing dependency leaves discovery incomplete. A stop or test-first decision ends the path to coding for now.
 - **Design Lead** inspects the current experience and design system. Use Impeccable, relevant Better skills, Motion Design where applicable and Figma. A new component needs a draft before coding, even on Quick. Keep proposals apart from current screens. Return links, customer consequences and unresolved choices.
@@ -43,13 +49,14 @@ Assign one subagent lead for each active stage. Skip unnecessary stages.
 
 Apply Ponytail when choosing and reviewing the simplest viable approach. Explain extra engineering and maintenance, reversibility, customer impact, failure case and when the more involved option pays off. One sentence suffices for a routine choice. Treat an accepted drawback as a constraint. Escalate a new cost or reversal before affected work continues.
 
-In chat link the proposal and use a small diagram, even one line such as “Save locally → available offline → lost on reinstall”. Use only relevant labels in the owner's language — MUST required, MUST NOT forbidden, SHOULD expected with explained exceptions, MAY optional within permissions. Ask one question. Specify exactly what assent would authorize, or the required command when assent alone is insufficient.
+In chat link the proposal and use a small diagram, even one line such as “Save locally → available offline → lost on reinstall”. Use only relevant labels in the owner's language — MUST required, MUST NOT forbidden, SHOULD expected with explained exceptions, MAY optional within permissions. When a decision is needed, ask one question. Specify exactly what assent would authorize, or the required command when assent alone is insufficient.
 
 At each decision or handoff update one `## Decision` section in the feature document, creating it once when absent. Respect read-only commands and active workflow write restrictions. If a stop forbids writing, retain the pending update in chat and reconcile at the next permitted step. For **each** decision retain the proposal, exact owner reply or command, date, source and scope revision. A link alone is insufficient.
 
 ```markdown
 ## Decision
 - Scope — stage, revision, bounds, option and accepted customer impact
+- Product — outcome, key assumption, recommendation, owner choice or pending question, accepted uncertainty
 - Design — decision and evidence, pending or unnecessary
 - Implementation — separate decision and evidence, work or ticket IDs, branch and Git actions
 - Checks — verified revision and result, dependency summary, ticket and evidence links

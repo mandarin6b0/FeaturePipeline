@@ -6,7 +6,9 @@
 $feature Let people reopen their last export
 ```
 
-For example, saving a file locally is cheap and works offline. Reinstalling the app can erase that history. Syncing adds the cost of managing accounts, remote storage and conflicts. FeaturePipeline asks which trade-off you accept before assigning the work. A reviewer can flag a new risk, such as losing history on logout, without reopening the accepted reinstall trade-off.
+First, Elephant checks what returning users struggle with. If they can find the file but need to repeat the same settings, remembering those settings may help more than keeping a copy of the file.
+
+If they need the file itself, saving it locally is cheap and works offline. Reinstalling the app can erase that history. Syncing adds the cost of managing accounts, remote storage and conflicts. FeaturePipeline asks which trade-off you accept before assigning the work. A reviewer can flag a new risk, such as losing history on logout, without reopening the accepted reinstall trade-off.
 
 ## Quick start
 
@@ -37,7 +39,7 @@ Only the two local skills are installed. See [stage dependencies](#stage-depende
 flowchart TD
     You[Product owner] <--> E[Elephant · coordinator]
     E -->|Product uncertainty| D[Discovery Lead]
-    E -->|New UI| F[Design Lead]
+    E -->|Product choice settled and new UI needed| F[Design Lead]
     D -->|Evidence or a reason to stop| E
     F -->|Draft and customer impact| E
     E -->|Approved scope and approach| I[Implementation Lead]
@@ -55,6 +57,12 @@ flowchart TD
 | Deep | Migrate saved exports | Examine alternatives, dependencies, failure modes and recovery. |
 
 You can request a route explicitly. A migration still needs risk and recovery checks on Quick. Every route retains implementation approval and independent review. A lead can work sequentially when nested delegation is unavailable. Missing required checks remain visible.
+
+### Discovery on every route
+
+Elephant challenges the idea before design on Quick, Standard and Deep. It checks who has the problem, what should change and how you would notice. Expect the strongest objection, a cheaper option and a recommendation to proceed, test first or stop. If Elephant disagrees with the Discovery Lead, you hear both views and why.
+
+For a clear copy fix, one line on the outcome and risk can be enough. If the answer could change the approach, Elephant asks one question and waits before starting design. You can accept uncertainty and move on. The [discovery procedure](skills/feature/references/discovery.md) ships with the skill and works without private rules.
 
 ## Commands
 
