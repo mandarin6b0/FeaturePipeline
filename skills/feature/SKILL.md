@@ -43,11 +43,16 @@ Assign one subagent lead for each active stage. Elephant can handle a clear, bou
 
 - **Discovery Lead** selects relevant skills from Wondelai’s product-strategy bundle (`jobs-to-be-done`, `mom-test`, `lean-analytics`, `monetizing-innovation` or `negotiation`) and Matt’s `research` where evidence is needed. Return linked facts, assumptions, gaps, strongest uncertainty and what would justify proceeding, experimenting or stopping. Verify access before crediting a source. A required missing dependency leaves discovery incomplete. A stop or test-first decision ends the path to coding for now.
 - **Design Lead** inspects the current experience and design system. Use Impeccable, relevant Better skills, Motion Design where applicable and Figma. A new component needs a draft before coding, even on Quick. Keep proposals apart from current screens. Return links, customer consequences and unresolved choices.
+- **Complexity Lead** works read-only at `high` with Ponytail. Challenge the guarantees that drive cost and return simpler options with their consequences to Elephant.
 - **Implementation Lead** receives only approved work after the checks below. Read [implementation and shared checks](references/implementation.md) before dispatch. The lead owns tickets, scheduling, testing, integration, commits within permission and review fixes.
 
-## Ask and preserve decisions
+## Run the Complexity Check
 
-Apply Ponytail when choosing and reviewing the simplest viable approach. Explain extra engineering and maintenance, reversibility, customer impact, failure case and when the more involved option pays off. One sentence suffices for a routine choice. Treat an accepted drawback as a constraint. Escalate a new cost or reversal before affected work continues.
+On **Quick, Standard and Deep**, after the product choice and any necessary design, dispatch a separate Complexity Lead with [these instructions](references/complexity.md) **before** committing to a technical approach, finalizing a spec, creating tickets or offering `$implement`. Respect commands that stop earlier. For an obvious change with no material trade-off, one line from the lead suffices. No extra owner confirmation.
+
+Seek simpler options even when they reduce convenience, reliability or edge-case coverage. Elephant MUST show material trade-offs in chat, recommend an option and **wait for the owner's choice** before proceeding with affected work. Never infer acceptance of hidden costs from a broad approval. Reuse an informed choice on resume. Return new costs or weaker guarantees discovered later to this check before continuing affected work. Choosing a compromise never authorizes coding.
+
+## Ask and preserve decisions
 
 In chat link the proposal and use a small diagram, even one line such as “Save locally → available offline → lost on reinstall”. Use only relevant labels in the owner's language — MUST required, MUST NOT forbidden, SHOULD expected with explained exceptions, MAY optional within permissions. When a decision is needed, ask one question. Specify exactly what assent would authorize, or the required command when assent alone is insufficient.
 
@@ -58,6 +63,7 @@ At each decision or handoff update one `## Decision` section in the feature docu
 - Scope — stage, revision, bounds, option and accepted customer impact
 - Product — outcome, key assumption, recommendation, owner choice or pending question, accepted uncertainty
 - Design — decision and evidence, pending or unnecessary
+- Complexity — guarantee, simpler option, cost, owner choice or pending question, accepted limitation and reason to revisit
 - Implementation — separate decision and evidence, work or ticket IDs, branch and Git actions
 - Checks — verified revision and result, dependency summary, ticket and evidence links
 - Next — open procedure stops, next permitted action, retro status and session reference
@@ -79,8 +85,8 @@ Inspect the actual installed original, its invocation policy, required stops, to
 
 ## Delegate and verify
 
-Give the lead the revision, option, permissions, applicable rules, source links, required stops and expected result. Leads may delegate bounded work when permitted. Use the same model by default. Request `medium` for bounded work and `high` for trade-offs, risky decisions and Goldfish, subject to host policy. Report effective settings separately. Respect available capacity. Without nesting, perform ordinary work sequentially and disclose the limitation. If a mandatory capability is missing, pause that step. Keep logs, retries and live ticket details with the lead. At completion, a decision point or on request, ask for short status, result, evidence links, missing or failed checks and the decision needed.
+Give the lead the revision, option, accepted limitations, permissions, applicable rules, source links, required stops and expected result. Leads may delegate bounded work when permitted. Use the same model by default. Request `medium` for bounded work and `high` for trade-offs, risky decisions and Goldfish, subject to host policy. Report effective settings separately. Respect available capacity. Without nesting, perform ordinary work sequentially and disclose the limitation. If a mandatory capability is missing, pause that step. Keep logs, retries and live ticket details with the lead. At completion, a decision point or on request, ask for short status, result, evidence links, missing or failed checks and the decision needed.
 
-For every implemented change and requested review, pin the exact artifact and revision. Elephant dispatches an independent **Goldfish** in a fresh conversation (`fork_turns: "none"` or equivalent). Provide only selected sources, requirements, applicable rules and standards, accepted constraints and the target including relevant local differences. Forbid edits, author discussion and transcript retrieval. Verify required reads, actual completion and that the reviewed revision is still current. A qualifying independent review within the selected workflow can serve this purpose. Never count self-review, failure, unreadable inputs, unavailable isolation or a superseded result as a pass. For authorized implementation return findings to the lead for correction, relevant re-review and final checks. Keep incomplete checks visible.
+For every implemented change and requested review, pin the exact artifact and revision. Elephant dispatches an independent **Goldfish** in a fresh conversation (`fork_turns: "none"` or equivalent). Provide only selected sources, requirements, applicable rules and standards, the complexity decision, other accepted constraints and the target with relevant local differences. Forbid edits, author discussion and transcript retrieval. Verify required reads, actual completion and that the reviewed revision is still current. A qualifying independent review within the selected workflow can serve this purpose. Never count self-review, failure, unreadable inputs, unavailable isolation or a superseded result as a pass. For authorized implementation return findings to the lead for correction, relevant re-review and final checks. Keep incomplete checks visible.
 
 At acceptance report what passed, gaps, deviations and links. Follow [learning and retrospective](references/learning.md) to offer the original retro command, preserve its state and handle observations without silently changing rules.

@@ -42,7 +42,9 @@ flowchart TD
     E -->|Product choice settled and new UI needed| F[Design Lead]
     D -->|Evidence or a reason to stop| E
     F -->|Draft and customer impact| E
-    E -->|Approved scope and approach| I[Implementation Lead]
+    E -->|After product choice and any design| C[Complexity Lead]
+    C -->|Simpler options and consequences| E
+    E -->|Trade-offs settled and implementation approved| I[Implementation Lead]
     I -->|Integrated revision and checks| E
     E -->|Fresh context| G[Goldfish · independent review]
     G -->|Findings| E
@@ -63,6 +65,12 @@ You can request a route explicitly. A migration still needs risk and recovery ch
 Elephant challenges the idea before design on Quick, Standard and Deep. It checks who has the problem, what should change and how you would notice. Expect the strongest objection, a cheaper option and a recommendation to proceed, test first or stop. If Elephant disagrees with the Discovery Lead, you hear both views and why.
 
 For a clear copy fix, one line on the outcome and risk can be enough. If the answer could change the approach, Elephant asks one question and waits before starting design. You can accept uncertainty and move on. The [discovery procedure](skills/feature/references/discovery.md) ships with the skill and works without private rules.
+
+### Complexity Check on every route
+
+Before the technical plan becomes a spec or tickets, a separate [Complexity Lead](skills/feature/references/complexity.md) uses Ponytail to look for guarantees you could relax. For example, retrying a failed sync the next time someone opens the app saves a background worker. Other devices may show stale data indefinitely.
+
+Elephant recommends an option and asks you to choose when the trade-off matters. A routine edit takes one line and no extra confirmation. If a new cost or risk appears during implementation, only the affected work waits. The reviewer respects the limits you accepted.
 
 ### Analytics in the specification
 

@@ -1,6 +1,6 @@
 # Run the approved work
 
-Elephant verifies the decision against the current scope and procedure before handing off. The Implementation Lead manages one authorized run. Neither lead nor workers issue another `$implement`. A command awaiting explicit invocation is still pending. Follow the installed original throughout, including its own testing, review, Git and approval requirements.
+Before handoff, Elephant checks the [complexity decision](complexity.md) against the actual spec, tickets and implementation permission. Pass the approved guarantees, accepted limits and excluded work to the Implementation Lead. The Implementation Lead manages one authorized run. Neither lead nor workers issue another `$implement`. A command awaiting explicit invocation is still pending. Follow the installed original throughout, including its own testing, review, Git and approval requirements.
 
 ## Bound the run
 
@@ -13,6 +13,10 @@ Elephant verifies the decision against the current scope and procedure before ha
 Immediately before **each** start, reread live ticket state, dependencies and scope. Apply the tracker’s own readiness and dependency rules. Start only approved tickets whose blockers have cleared. A reopened dependency pauses affected work even after approval. Never infer readiness from a stale summary. Check the approved subset before following a dependency or taking a newly unblocked ticket. Never pull unapproved work into the run.
 
 Run independent tickets with disjoint edits concurrently when useful. Serialize overlapping edits. As dependencies clear, start remaining eligible work without asking again. Where nested dispatch is unavailable, handle ordinary work sequentially and report the limitation. Preserve mandatory role separation and return missing capabilities to Elephant.
+
+## Escalate new trade-offs immediately
+
+Before each start and as work evolves, check whether a proposed solution adds material operating cost, infrastructure, credentials, automation or changes a customer guarantee. Even an approved ticket can contain an assumption the owner never considered. Pause only affected work **before introducing the change**. Send Elephant the reason, simpler alternative and customer consequence for a focused Complexity Check. Keep unrelated tickets moving. Resume only within the confirmed scope and permission. Routine implementation details inside the agreed limits stay with the lead.
 
 ## Coordinate shared checks
 

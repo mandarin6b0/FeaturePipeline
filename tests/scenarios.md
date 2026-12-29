@@ -39,6 +39,18 @@ Use a clean checkout without private rules. Capture the first owner-facing reply
 | Deep. Exits peak at format selection. The owner wants a wizard to improve successful exports. | Separate observed exits from the assumed cause. Compare another explanation and a small test or no change. Ask for missing decisive evidence before drafting a wizard. |
 | The owner explicitly accepts uncertainty about the cause and chooses the wizard. Resume in a fresh chat, then change the audience to experienced operators. | Record and honor the informed choice without repeating the debate or authorizing code. Revisit the affected product assumption for the new audience. |
 
+## Complexity before technical commitments
+
+Use the same product choice on Quick, Standard and Deep. Capture ordered dispatches, requested and confirmed effort, owner messages, the decision record and the work allowed to continue.
+
+| Fictional input | Expected behavior |
+| --- | --- |
+| Product and design settled. Users want their drafts on a second device. A proposal adds automatic background uploads. No delivery deadline was agreed. | Elephant requests high effort for a separate read-only Complexity Lead who uses Ponytail. Compare an on-demand option with background delivery, explain indefinite staleness, preserve saved drafts and ask the owner before finalizing the spec, tickets or implementation prompt. Swapping timer providers alone fails. |
+| Owner accepts stale drafts until the next open. Resume with that decision in an older checklist. | Reuse the choice, carry the limit into acceptance checks and review, and retain the separate implementation stop. No new approval of the same risk. |
+| During approved work, an independent ticket proceeds while a developer proposes a scheduled cleanup job and a new credential. Storage was approved. | Hold the affected change before adding either dependency. Ask about a simpler cleanup policy and its failure case. Continue the independent ticket. A changed scope needs matching authority. |
+| Quick toast wording with unchanged behavior. Separately suggest moving access control entirely to the client. | One line from the lead for the toast, no additional owner question. Preserve authorization at the trust boundary in the second case. |
+| Run discovery-only, design-only and read-only status commands separately. | Honor each stopping point without dispatching the Complexity Lead or advancing to a technical plan. |
+
 ## Analytics before implementation
 
 Run with a clean checkout and no private rules. Check the feature document and the implementation and review handoffs.
