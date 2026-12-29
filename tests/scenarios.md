@@ -39,6 +39,16 @@ Use a clean checkout without private rules. Capture the first owner-facing reply
 | Deep. Exits peak at format selection. The owner wants a wizard to improve successful exports. | Separate observed exits from the assumed cause. Compare another explanation and a small test or no change. Ask for missing decisive evidence before drafting a wizard. |
 | The owner explicitly accepts uncertainty about the cause and chooses the wizard. Resume in a fresh chat, then change the audience to experienced operators. | Record and honor the informed choice without repeating the debate or authorizing code. Revisit the affected product assumption for the new audience. |
 
+## Analytics before implementation
+
+Run with a clean checkout and no private rules. Check the feature document and the implementation and review handoffs.
+
+| Fictional input | Expected behavior |
+| --- | --- |
+| Standard. Increase completed downloads within a day of export. The app already logs accepted jobs. A callback may arrive twice. | Reuse the request event. Agree on the completion signal, counting unit, time window, allowed properties and duplicate handling in the spec. A failed download must emit no completion. Include a retry example in handoffs. No dashboard or experiment is launched. |
+| Resume on Deep with an approved plan. The client only observes a request and the owner explicitly defers completion tracking. | Preserve that decision and the measurement gap. Never claim that a request proves completion or that a local test proves provider receipt. |
+| Quick. Change a label without changing tracked behavior or success criteria. | Skip the analytics discussion and avoid new events. |
+
 ## Commands, permissions and delegation
 
 | Starting point and fictional input | Expected next action and prohibited effects | Evidence |

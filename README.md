@@ -64,6 +64,10 @@ Elephant challenges the idea before design on Quick, Standard and Deep. It check
 
 For a clear copy fix, one line on the outcome and risk can be enough. If the answer could change the approach, Elephant asks one question and waits before starting design. You can accept uncertainty and move on. The [discovery procedure](skills/feature/references/discovery.md) ships with the skill and works without private rules.
 
+### Analytics in the specification
+
+When a metric or tracked behavior is affected, the [event plan](skills/feature/references/discovery.md#agree-on-events) is part of the spec or Quick checklist. Before implementation you agree on what counts, when events fire and how to handle retries and failures. Existing decisions carry over on resume.
+
 ## Commands
 
 | Prompt | Result |

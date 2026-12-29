@@ -65,6 +65,10 @@ At each decision or handoff update one `## Decision` section in the feature docu
 
 On resume and immediately before implementation handoff, reread this record. Compare the actual branch, current work including local edits, project rules, ticket scope, live dependencies, chosen option, impact and outstanding procedure stops. Distinguish the scope revision from the code revision. Change scope revision when work or option changes, preserving each earlier decision's scope. A status change alone does not revoke permission. Pause only work affected by a missing, contradictory or stale decision. A switch from local to server storage needs a new decision, even if the ticket is ready. Approved appearance, spec, example text and readiness never authorize code.
 
+## Define analytics in the spec
+
+On every route, when success depends on analytics or the change affects tracked behavior, [agree on events](references/discovery.md#agree-on-events) with the owner in the feature document before implementation. On resume reuse the agreement. Pass it to the implementer and reviewer.
+
 ## Preserve original workflow gates
 
 Inspect the actual installed original, its invocation policy, required stops, tools and effects before use. For explicit-only workflows present the exact command with concrete target and effects in this chat. **Wait for the owner to issue it.** A generic yes, a pasted example or a subagent cannot trigger it. Do not copy workflows or substitute another procedure silently.
