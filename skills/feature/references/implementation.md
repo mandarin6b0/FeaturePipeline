@@ -25,7 +25,17 @@ Before each start and as work evolves, check whether a proposed solution adds ma
 3. Start one queued command at a time. Wait for exit, check for intervening changes, and return the result and evidence link to the requester. If inputs changed during a run, discard the result, establish stable inputs again and rerun. After an interruption check for an active process before restarting.
 4. Across worktrees allow concurrent runs only after verifying separate source files, generated files, build outputs, simulators and other shared test resources. Otherwise share the queue. Separate log directories alone do not isolate a build.
 
-Use the project’s documented checks, generation commands and test targets. Reserve shared devices and simulators for one run at a time. Follow local device-access rules. A test plan alone cannot authorize access to a physical device.
+Use the project's documented checks, generation commands and test targets. Follow local device-access rules. A test plan alone cannot authorize access to a physical device.
+
+When projects or sessions share a test device, use a dedicated instance or a reservation keyed by device ID that all participating runners honor. Hold it from before the test command starts until its child processes exit, even on cancellation. A one-time idle check cannot prevent another runner from taking the device later. Skip extra locking when the environment already isolates devices.
+
+### Read check results
+
+Follow the command's progress stream until it exits. Start with the run summary (for example, `summary.json`), then look up failed test identifiers in the structured results (such as `tests.json`). Treat interrupted runs as incomplete and label any counts as partial. If the summary is missing, start at the end of the affected step's log. Read the lines around the first actionable failure and the relevant function before expanding the search.
+
+### Compare changed UI before the full suite
+
+After focused checks and before the final full run, use the [Figma comparison](figma.md) for affected UI states, including states added or changed during implementation. For each state, link a capture in the existing QA record and record the main action, observed outcome and any accepted differences. Recheck states affected by review fixes. If the device or frame is unavailable, record the specific gap and continue independent checks. This comparison grants no permission to edit Figma. Skip it when the change has no UI impact.
 
 ## Verify the integrated revision
 
